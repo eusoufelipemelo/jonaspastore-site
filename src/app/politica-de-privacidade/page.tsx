@@ -32,6 +32,11 @@ export default function PrivacidadePage() {
           a visita para medir anúncios.
         </li>
         <li>
+          <strong>Placar de visitas e contatos:</strong> o sistema de conteúdo da OutBox conta, de forma agregada, de onde as
+          visitas chegam (por exemplo, uma busca no Google) e os cliques nos botões de contato, sem cookie, sem guardar o seu IP e
+          sem identificar você.
+        </li>
+        <li>
           <strong>Registros técnicos:</strong> endereço IP, navegador e páginas acessadas, guardados pelo servidor de hospedagem
           por segurança.
         </li>
@@ -42,7 +47,7 @@ export default function PrivacidadePage() {
       <ul>
         <li>Responder ao seu contato e enviar as informações do treinamento que você pediu (execução de contrato e procedimentos preliminares, art. 7º, V, da LGPD);</li>
         <li>Medir o resultado das campanhas, com o seu consentimento (art. 7º, I);</li>
-        <li>Manter o site seguro e funcionando (legítimo interesse, art. 7º, IX).</li>
+        <li>Manter o site seguro e funcionando e saber, em números agregados, de onde vêm as visitas e os contatos (legítimo interesse, art. 7º, IX).</li>
       </ul>
 
       <h2>Com quem compartilhamos</h2>

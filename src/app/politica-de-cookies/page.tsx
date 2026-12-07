@@ -12,8 +12,12 @@ export default function CookiesPage() {
     <LegalPage title={title} intro="O que fica guardado no seu navegador e como mudar sua escolha." path="/politica-de-cookies">
       <h2>Necessários</h2>
       <p>
-        O site guarda no seu navegador (armazenamento local) apenas a sua escolha sobre cookies, para não perguntar de novo a
+        O site guarda no seu navegador (armazenamento local) a sua escolha sobre cookies, para não perguntar de novo a
         cada página. Isso não identifica você.
+      </p>
+      <p>
+        Para a contagem agregada de visitas e contatos, o navegador também guarda, só enquanto a aba estiver aberta, de onde você
+        chegou ao site (<code>obx_placar</code>). Some quando você fecha a aba e não identifica você.
       </p>
 
       <h2>Medição (só com o seu aceite)</h2>
